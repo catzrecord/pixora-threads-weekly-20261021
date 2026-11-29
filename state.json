@@ -1272,12 +1272,12 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DgSUB9hDQes"
     },
     "SIX-118": {
-      "state": "container_created",
+      "state": "publishing",
       "children": [
         "18092792387505784",
         "18092792393505784"
       ],
-      "updated_at": "2026-11-29T02:06:36.926591+00:00",
+      "updated_at": "2026-11-29T02:06:53.376788+00:00",
       "container_id": "18092792645505784"
     }
   }
