@@ -1294,13 +1294,15 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DgUOBkqGV3Z"
     },
     "SIX-120": {
-      "state": "publishing",
+      "state": "published",
       "children": [
         "18092891615505784",
         "18092891627505784"
       ],
-      "updated_at": "2026-11-29T14:39:55.270636+00:00",
-      "container_id": "18092891921505784"
+      "updated_at": "2026-11-29T14:40:00.974912+00:00",
+      "container_id": "18092891921505784",
+      "published_id": "17919454956496748",
+      "permalink": "https://www.threads.com/@1fatherx/post/DgVEKD7mRGm"
     }
   }
 }
