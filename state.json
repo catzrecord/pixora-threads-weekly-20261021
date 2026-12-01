@@ -1357,13 +1357,15 @@
       "updated_at": "2026-12-01T07:52:05.608413+00:00"
     },
     "SIX-126": {
-      "state": "publishing",
+      "state": "published",
       "children": [
         "18093329045505784",
         "18093329048505784"
       ],
-      "updated_at": "2026-12-01T14:13:56.834638+00:00",
-      "container_id": "18093329210505784"
+      "updated_at": "2026-12-01T14:14:03.894740+00:00",
+      "container_id": "18093329210505784",
+      "published_id": "17910536610671151",
+      "permalink": "https://www.threads.com/@1fatherx/post/DgaKxdIkwP4"
     }
   }
 }
