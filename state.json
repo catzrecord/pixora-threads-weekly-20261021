@@ -1388,13 +1388,15 @@
       "updated_at": "2026-12-02T07:06:04.895777+00:00"
     },
     "SIX-129": {
-      "state": "publishing",
+      "state": "published",
       "children": [
         "18093439400505784",
         "18093439406505784"
       ],
-      "updated_at": "2026-12-02T14:43:55.467472+00:00",
-      "container_id": "18093439607505784"
+      "updated_at": "2026-12-02T14:44:01.802437+00:00",
+      "container_id": "18093439607505784",
+      "published_id": "18000213498050377",
+      "permalink": "https://www.threads.com/@1fatherx/post/Dgcy_5GHLGm"
     }
   }
 }
