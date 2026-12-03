@@ -1422,12 +1422,12 @@
       "permalink": "https://www.threads.com/@1fatherx/post/Dgen9JPD9-l"
     },
     "SIX-132": {
-      "state": "container_created",
+      "state": "publishing",
       "children": [
         "18093538772505784",
         "18093538775505784"
       ],
-      "updated_at": "2026-12-03T13:04:36.479767+00:00",
+      "updated_at": "2026-12-03T13:04:53.274714+00:00",
       "container_id": "18093539009505784"
     }
   }
