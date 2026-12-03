@@ -1400,12 +1400,13 @@
       "permalink": "https://www.threads.com/@1fatherx/post/Dgcy_5GHLGm"
     },
     "SIX-130": {
-      "state": "children_created",
+      "state": "container_created",
       "children": [
         "18093491936505784",
         "18093491942505784"
       ],
-      "updated_at": "2026-12-03T02:31:05.736949+00:00"
+      "updated_at": "2026-12-03T02:31:39.009391+00:00",
+      "container_id": "18093492110505784"
     }
   }
 }
