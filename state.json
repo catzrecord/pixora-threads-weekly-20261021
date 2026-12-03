@@ -1400,13 +1400,15 @@
       "permalink": "https://www.threads.com/@1fatherx/post/Dgcy_5GHLGm"
     },
     "SIX-130": {
-      "state": "publishing",
+      "state": "published",
       "children": [
         "18093491936505784",
         "18093491942505784"
       ],
-      "updated_at": "2026-12-03T02:31:56.040229+00:00",
-      "container_id": "18093492110505784"
+      "updated_at": "2026-12-03T02:32:02.282351+00:00",
+      "container_id": "18093492110505784",
+      "published_id": "18082556819419898",
+      "permalink": "https://www.threads.com/@1fatherx/post/DgeEBfygf3r"
     }
   }
 }
