@@ -1411,12 +1411,13 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DgeEBfygf3r"
     },
     "SIX-131": {
-      "state": "children_created",
+      "state": "container_created",
       "children": [
         "18093514928505784",
         "18093514931505784"
       ],
-      "updated_at": "2026-12-03T07:45:04.387686+00:00"
+      "updated_at": "2026-12-03T07:45:37.307082+00:00",
+      "container_id": "18093515090505784"
     }
   }
 }
