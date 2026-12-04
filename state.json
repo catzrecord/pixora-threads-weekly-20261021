@@ -1455,13 +1455,15 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DghI2wEAZLS"
     },
     "SIX-135": {
-      "state": "publishing",
+      "state": "published",
       "children": [
         "18093642251505784",
         "18093642257505784"
       ],
-      "updated_at": "2026-12-04T13:59:54.053306+00:00",
-      "container_id": "18093642437505784"
+      "updated_at": "2026-12-04T13:59:59.605717+00:00",
+      "container_id": "18093642437505784",
+      "published_id": "17960254923278658",
+      "permalink": "https://www.threads.com/@1fatherx/post/Dgh3jQPDmKR"
     }
   }
 }
