@@ -1433,12 +1433,13 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DgfMdcyjE2G"
     },
     "SIX-133": {
-      "state": "children_created",
+      "state": "container_created",
       "children": [
         "18093597233505784",
         "18093597236505784"
       ],
-      "updated_at": "2026-12-04T02:49:04.616867+00:00"
+      "updated_at": "2026-12-04T02:49:38.159800+00:00",
+      "container_id": "18093597395505784"
     }
   }
 }
