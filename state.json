@@ -1444,12 +1444,13 @@
       "permalink": "https://www.threads.com/@1fatherx/post/Dggq4KCFdJd"
     },
     "SIX-134": {
-      "state": "children_created",
+      "state": "container_created",
       "children": [
         "18093611555505784",
         "18093611561505784"
       ],
-      "updated_at": "2026-12-04T07:11:03.951037+00:00"
+      "updated_at": "2026-12-04T07:11:35.836325+00:00",
+      "container_id": "18093611720505784"
     }
   }
 }
