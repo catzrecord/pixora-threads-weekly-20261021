@@ -1466,13 +1466,14 @@
       "permalink": "https://www.threads.com/@1fatherx/post/Dgh3jQPDmKR"
     },
     "SIX-136": {
-      "state": "container_created",
+      "state": "missed",
       "children": [
         "18093694895505784",
         "18093694898505784"
       ],
-      "updated_at": "2026-12-05T02:02:39.552985+00:00",
-      "container_id": "18093695060505784"
+      "updated_at": "2026-12-05T08:36:54.626272+00:00",
+      "container_id": "18093695060505784",
+      "error": "More than 30 minutes late; no catch-up burst"
     },
     "SIX-137": {
       "state": "children_created",
