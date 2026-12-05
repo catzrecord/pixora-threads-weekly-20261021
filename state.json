@@ -1485,13 +1485,15 @@
       "error": "More than 30 minutes late; no catch-up burst"
     },
     "SIX-138": {
-      "state": "publishing",
+      "state": "published",
       "children": [
         "18093741344505784",
         "18093741347505784"
       ],
-      "updated_at": "2026-12-05T13:22:53.446676+00:00",
-      "container_id": "18093741572505784"
+      "updated_at": "2026-12-05T13:22:58.934757+00:00",
+      "container_id": "18093741572505784",
+      "published_id": "18121158991823071",
+      "permalink": "https://www.threads.com/@1fatherx/post/DgkYHFwDQrP"
     }
   }
 }
