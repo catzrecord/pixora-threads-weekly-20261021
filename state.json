@@ -1485,12 +1485,13 @@
       "error": "More than 30 minutes late; no catch-up burst"
     },
     "SIX-138": {
-      "state": "children_created",
+      "state": "container_created",
       "children": [
         "18093741344505784",
         "18093741347505784"
       ],
-      "updated_at": "2026-12-05T13:22:04.216771+00:00"
+      "updated_at": "2026-12-05T13:22:36.846495+00:00",
+      "container_id": "18093741572505784"
     }
   }
 }
