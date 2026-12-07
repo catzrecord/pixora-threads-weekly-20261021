@@ -1540,13 +1540,15 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DgoTFDfDY2U"
     },
     "SIX-143": {
-      "state": "publishing",
+      "state": "published",
       "children": [
         "18093918794505784",
         "18093918800505784"
       ],
-      "updated_at": "2026-12-07T06:24:54.277934+00:00",
-      "container_id": "18093918959505784"
+      "updated_at": "2026-12-07T06:24:59.738586+00:00",
+      "container_id": "18093918959505784",
+      "published_id": "18403837651204646",
+      "permalink": "https://www.threads.com/@1fatherx/post/Dgox3jKgivH"
     }
   }
 }
