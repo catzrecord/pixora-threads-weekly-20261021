@@ -1540,12 +1540,12 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DgoTFDfDY2U"
     },
     "SIX-143": {
-      "state": "container_created",
+      "state": "publishing",
       "children": [
         "18093918794505784",
         "18093918800505784"
       ],
-      "updated_at": "2026-12-07T06:24:37.489964+00:00",
+      "updated_at": "2026-12-07T06:24:54.277934+00:00",
       "container_id": "18093918959505784"
     }
   }
