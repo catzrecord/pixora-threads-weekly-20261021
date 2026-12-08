@@ -1584,12 +1584,13 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DgrYJcGmXLf"
     },
     "SIX-147": {
-      "state": "children_created",
+      "state": "container_created",
       "children": [
         "18094052846505784",
         "18094052852505784"
       ],
-      "updated_at": "2026-12-08T13:18:05.953592+00:00"
+      "updated_at": "2026-12-08T13:18:38.841447+00:00",
+      "container_id": "18094053329505784"
     }
   }
 }
