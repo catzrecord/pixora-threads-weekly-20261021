@@ -1595,12 +1595,13 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DgsGCotCAvx"
     },
     "SIX-148": {
-      "state": "children_created",
+      "state": "container_created",
       "children": [
         "18094117289505784",
         "18094117295505784"
       ],
-      "updated_at": "2026-12-09T01:59:05.962077+00:00"
+      "updated_at": "2026-12-09T01:59:39.659907+00:00",
+      "container_id": "18094117463505784"
     }
   }
 }
