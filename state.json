@@ -1617,12 +1617,12 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DguBo4-jSF6"
     },
     "SIX-150": {
-      "state": "container_created",
+      "state": "publishing",
       "children": [
         "18094172537505784",
         "18094172540505784"
       ],
-      "updated_at": "2026-12-09T14:16:40.564865+00:00",
+      "updated_at": "2026-12-09T14:16:57.807140+00:00",
       "container_id": "18094172705505784"
     }
   }
