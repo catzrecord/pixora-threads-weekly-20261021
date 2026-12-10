@@ -1639,12 +1639,13 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DgwC10xiIXJ"
     },
     "SIX-152": {
-      "state": "children_created",
+      "state": "missed",
       "children": [
         "18094252934505784",
         "18094252940505784"
       ],
-      "updated_at": "2026-12-10T07:03:04.736320+00:00"
+      "updated_at": "2026-12-10T21:35:21.203103+00:00",
+      "error": "More than 30 minutes late; no catch-up burst"
     },
     "SIX-153": {
       "state": "published",
