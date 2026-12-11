@@ -1670,12 +1670,12 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DgyscTFj-Wa"
     },
     "SIX-155": {
-      "state": "container_created",
+      "state": "publishing",
       "children": [
         "18094357385505784",
         "18094357406505784"
       ],
-      "updated_at": "2026-12-11T06:57:37.689622+00:00",
+      "updated_at": "2026-12-11T06:57:55.235014+00:00",
       "container_id": "18094357469505784"
     }
   }
