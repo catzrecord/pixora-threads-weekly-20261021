@@ -433,11 +433,13 @@
       "published_at": "2026-12-12T09:38:53.583752+00:00"
     },
     "18137804173783528": {
-      "state": "publishing",
+      "state": "published",
       "root_id": "18165310576502210",
       "container_id": "18094496408505784",
       "reply_text": "DM gw ya kak.",
-      "updated_at": "2026-12-12T11:09:51.479455+00:00"
+      "updated_at": "2026-12-12T11:09:56.778002+00:00",
+      "published_id": "18041870177904802",
+      "published_at": "2026-12-12T11:09:56.777979+00:00"
     }
   },
   "scan_offset": 51
