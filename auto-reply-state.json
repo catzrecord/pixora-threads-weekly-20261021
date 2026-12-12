@@ -424,11 +424,13 @@
       "published_at": "2026-12-04T04:05:19.172713+00:00"
     },
     "18238509478325640": {
-      "state": "publishing",
+      "state": "published",
       "root_id": "18133885423836552",
       "container_id": "18094490513505784",
       "reply_text": "DM gw. thanks",
-      "updated_at": "2026-12-12T09:38:48.834492+00:00"
+      "updated_at": "2026-12-12T09:38:53.583777+00:00",
+      "published_id": "18256886425309676",
+      "published_at": "2026-12-12T09:38:53.583752+00:00"
     }
   },
   "scan_offset": 50
