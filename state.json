@@ -1725,12 +1725,13 @@
       "permalink": "https://www.threads.com/@1fatherx/post/Dg2ettnjtjv"
     },
     "SIX-160": {
-      "state": "children_created",
+      "state": "container_created",
       "children": [
         "18094569362505784",
         "18094569365505784"
       ],
-      "updated_at": "2026-12-13T02:14:05.527659+00:00"
+      "updated_at": "2026-12-13T02:14:38.038080+00:00",
+      "container_id": "18094569425505784"
     }
   }
 }
