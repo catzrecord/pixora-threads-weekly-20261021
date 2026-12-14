@@ -1758,12 +1758,13 @@
       "permalink": "https://www.threads.com/@1fatherx/post/Dg5EbAViN-t"
     },
     "SIX-163": {
-      "state": "children_created",
+      "state": "missed",
       "children": [
         "18094697675505784",
         "18094697678505784"
       ],
-      "updated_at": "2026-12-14T02:45:05.649220+00:00"
+      "updated_at": "2026-12-14T04:50:42.221008+00:00",
+      "error": "More than 30 minutes late; no catch-up burst"
     }
   }
 }
