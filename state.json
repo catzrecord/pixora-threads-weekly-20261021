@@ -1824,12 +1824,12 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DhAF8alE10c"
     },
     "SIX-171": {
-      "state": "container_created",
+      "state": "publishing",
       "children": [
         "18094973501505784",
         "18094973504505784"
       ],
-      "updated_at": "2026-12-16T13:16:38.295016+00:00",
+      "updated_at": "2026-12-16T13:16:55.138936+00:00",
       "container_id": "18094973516505784"
     }
   }
