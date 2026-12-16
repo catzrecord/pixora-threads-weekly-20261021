@@ -1813,12 +1813,13 @@
       "permalink": "https://www.threads.com/@1fatherx/post/Dg_bfZ3n3kp"
     },
     "SIX-170": {
-      "state": "children_created",
+      "state": "container_created",
       "children": [
         "18094943564505784",
         "18094943567505784"
       ],
-      "updated_at": "2026-12-16T07:42:03.604120+00:00"
+      "updated_at": "2026-12-16T07:42:35.983204+00:00",
+      "container_id": "18094943579505784"
     }
   }
 }
