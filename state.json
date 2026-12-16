@@ -1802,13 +1802,15 @@
       "updated_at": "2026-12-15T19:54:40.216066+00:00"
     },
     "SIX-169": {
-      "state": "publishing",
+      "state": "published",
       "children": [
         "18094910042505784",
         "18094910045505784"
       ],
-      "updated_at": "2026-12-16T01:31:56.225173+00:00",
-      "container_id": "18094910057505784"
+      "updated_at": "2026-12-16T01:32:01.817429+00:00",
+      "container_id": "18094910057505784",
+      "published_id": "18065762576549883",
+      "permalink": "https://www.threads.com/@1fatherx/post/Dg_bfZ3n3kp"
     }
   }
 }
