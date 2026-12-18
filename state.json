@@ -1877,6 +1877,13 @@
       "container_id": "18095147498505784",
       "published_id": "18675002476062198",
       "permalink": "https://www.threads.com/@1fatherx/post/DhEr1ddgG8S"
+    },
+    "SIX-176": {
+      "state": "children_created",
+      "children": [
+        "18095170736505784"
+      ],
+      "updated_at": "2026-12-18T07:28:02.629378+00:00"
     }
   }
 }
