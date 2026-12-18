@@ -1890,13 +1890,15 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DhFN7rlkZfI"
     },
     "SIX-177": {
-      "state": "publishing",
+      "state": "published",
       "children": [
         "18095206196505784",
         "18095206199505784"
       ],
-      "updated_at": "2026-12-18T14:38:55.127674+00:00",
-      "container_id": "18095206214505784"
+      "updated_at": "2026-12-18T14:39:01.635976+00:00",
+      "container_id": "18095206214505784",
+      "published_id": "18458669659123367",
+      "permalink": "https://www.threads.com/@1fatherx/post/DhF_JWJHiUr"
     }
   }
 }
