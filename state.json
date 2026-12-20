@@ -1945,12 +1945,12 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DhJuyF_jbBB"
     },
     "SIX-182": {
-      "state": "container_created",
+      "state": "publishing",
       "children": [
         "18095410295505784",
         "18095410352505784"
       ],
-      "updated_at": "2026-12-20T07:40:37.170410+00:00",
+      "updated_at": "2026-12-20T07:40:53.776373+00:00",
       "container_id": "18095410361505784"
     }
   }
