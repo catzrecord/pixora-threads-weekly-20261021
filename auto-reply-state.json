@@ -451,11 +451,13 @@
       "published_at": "2026-12-15T11:20:07.149579+00:00"
     },
     "18135883208483701": {
-      "state": "publishing",
+      "state": "published",
       "root_id": "18118221176132295",
       "container_id": "18095471444505784",
       "reply_text": "DM gw. thanks",
-      "updated_at": "2026-12-20T20:08:08.663159+00:00"
+      "updated_at": "2026-12-20T20:08:16.010569+00:00",
+      "published_id": "18148056763525316",
+      "published_at": "2026-12-20T20:08:16.010546+00:00"
     }
   },
   "scan_offset": 52
