@@ -1934,12 +1934,13 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DhIiroLmTb2"
     },
     "SIX-181": {
-      "state": "children_created",
+      "state": "container_created",
       "children": [
         "18095379533505784",
         "18095379536505784"
       ],
-      "updated_at": "2026-12-20T01:32:04.576991+00:00"
+      "updated_at": "2026-12-20T01:32:37.685960+00:00",
+      "container_id": "18095379626505784"
     }
   }
 }
