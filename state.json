@@ -1976,12 +1976,13 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DhMY9G5jNRm"
     },
     "SIX-185": {
-      "state": "children_created",
+      "state": "container_created",
       "children": [
         "18095511782505784",
         "18095511785505784"
       ],
-      "updated_at": "2026-12-21T06:32:04.911846+00:00"
+      "updated_at": "2026-12-21T06:32:37.632883+00:00",
+      "container_id": "18095511827505784"
     }
   }
 }
