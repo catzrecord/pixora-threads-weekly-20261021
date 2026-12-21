@@ -1987,12 +1987,12 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DhM16LfFVmR"
     },
     "SIX-186": {
-      "state": "container_created",
+      "state": "publishing",
       "children": [
         "18095537897505784",
         "18095537900505784"
       ],
-      "updated_at": "2026-12-21T13:06:39.813643+00:00",
+      "updated_at": "2026-12-21T13:06:56.790555+00:00",
       "container_id": "18095537927505784"
     }
   }
