@@ -1998,13 +1998,15 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DhNjAR5CqW7"
     },
     "SIX-187": {
-      "state": "publishing",
+      "state": "published",
       "children": [
         "18095593259505784",
         "18095593265505784"
       ],
-      "updated_at": "2026-12-22T01:32:54.136552+00:00",
-      "container_id": "18095593277505784"
+      "updated_at": "2026-12-22T01:32:59.628107+00:00",
+      "container_id": "18095593277505784",
+      "published_id": "17988147981124507",
+      "permalink": "https://www.threads.com/@1fatherx/post/DhO4X0UDfIU"
     }
   }
 }
