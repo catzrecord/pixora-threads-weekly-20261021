@@ -2009,13 +2009,14 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DhO4X0UDfIU"
     },
     "SIX-188": {
-      "state": "container_created",
+      "state": "missed",
       "children": [
         "18095614043505784",
         "18095614046505784"
       ],
-      "updated_at": "2026-12-22T06:27:37.224099+00:00",
-      "container_id": "18095614073505784"
+      "updated_at": "2026-12-22T07:09:47.384854+00:00",
+      "container_id": "18095614073505784",
+      "error": "More than 30 minutes late; no catch-up burst"
     }
   }
 }
