@@ -2019,13 +2019,15 @@
       "error": "More than 30 minutes late; no catch-up burst"
     },
     "SIX-189": {
-      "state": "publishing",
+      "state": "published",
       "children": [
         "18095646626505784",
         "18095646629505784"
       ],
-      "updated_at": "2026-12-22T13:41:54.911753+00:00",
-      "container_id": "18095646653505784"
+      "updated_at": "2026-12-22T13:42:01.439407+00:00",
+      "container_id": "18095646653505784",
+      "published_id": "18152354257568515",
+      "permalink": "https://www.threads.com/@1fatherx/post/DhQLzTyDqNX"
     }
   }
 }
