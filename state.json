@@ -2052,12 +2052,12 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DhSFkpuABf_"
     },
     "SIX-192": {
-      "state": "container_created",
+      "state": "publishing",
       "children": [
         "18095765129505784",
         "18095765132505784"
       ],
-      "updated_at": "2026-12-23T13:09:38.574601+00:00",
+      "updated_at": "2026-12-23T13:09:55.698436+00:00",
       "container_id": "18095765147505784"
     }
   }
