@@ -2030,12 +2030,12 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DhQLzTyDqNX"
     },
     "SIX-190": {
-      "state": "container_created",
+      "state": "publishing",
       "children": [
         "18095703818505784",
         "18095703821505784"
       ],
-      "updated_at": "2026-12-23T01:42:41.741302+00:00",
+      "updated_at": "2026-12-23T01:42:59.398422+00:00",
       "container_id": "18095703944505784"
     }
   }
