@@ -2063,12 +2063,13 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DhSs7-LCh4c"
     },
     "SIX-193": {
-      "state": "children_created",
+      "state": "container_created",
       "children": [
         "18095824643505784",
         "18095824646505784"
       ],
-      "updated_at": "2026-12-24T01:52:04.081611+00:00"
+      "updated_at": "2026-12-24T01:52:36.584018+00:00",
+      "container_id": "18095824661505784"
     }
   }
 }
