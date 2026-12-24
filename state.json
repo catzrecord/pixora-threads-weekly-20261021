@@ -2074,13 +2074,15 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DhUEQCSCNqX"
     },
     "SIX-194": {
-      "state": "publishing",
+      "state": "published",
       "children": [
         "18095844671505784",
         "18095844674505784"
       ],
-      "updated_at": "2026-12-24T06:59:15.292480+00:00",
-      "container_id": "18095844713505784"
+      "updated_at": "2026-12-24T06:59:20.032449+00:00",
+      "container_id": "18095844713505784",
+      "published_id": "18132738376869273",
+      "permalink": "https://www.threads.com/@1fatherx/post/DhUnRhqALWf"
     }
   }
 }
