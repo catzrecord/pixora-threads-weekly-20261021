@@ -2118,12 +2118,12 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DhXKdwLiNj_"
     },
     "SIX-198": {
-      "state": "container_created",
+      "state": "publishing",
       "children": [
         "18096006527505784",
         "18096006530505784"
       ],
-      "updated_at": "2026-12-25T14:24:36.904480+00:00",
+      "updated_at": "2026-12-25T14:24:53.246363+00:00",
       "container_id": "18096006560505784"
     }
   }
