@@ -2107,12 +2107,13 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DhWupj0nMzg"
     },
     "SIX-197": {
-      "state": "children_created",
+      "state": "container_created",
       "children": [
         "18095965415505784",
         "18095965421505784"
       ],
-      "updated_at": "2026-12-25T06:44:05.438390+00:00"
+      "updated_at": "2026-12-25T06:44:38.615748+00:00",
+      "container_id": "18095965433505784"
     }
   }
 }
