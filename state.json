@@ -2096,12 +2096,12 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DhVSpSNEQzb"
     },
     "SIX-196": {
-      "state": "container_created",
+      "state": "publishing",
       "children": [
         "18095940308505784",
         "18095940314505784"
       ],
-      "updated_at": "2026-12-25T02:41:36.150959+00:00",
+      "updated_at": "2026-12-25T02:41:52.753667+00:00",
       "container_id": "18095940497505784"
     }
   }
