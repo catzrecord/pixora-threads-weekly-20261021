@@ -2151,13 +2151,15 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DhZr07eD_SW"
     },
     "SIX-201": {
-      "state": "publishing",
+      "state": "published",
       "children": [
         "18096122006505784",
         "18096122009505784"
       ],
-      "updated_at": "2026-12-26T14:24:54.719097+00:00",
-      "container_id": "18096122123505784"
+      "updated_at": "2026-12-26T14:25:00.271522+00:00",
+      "container_id": "18096122123505784",
+      "published_id": "17983506549153946",
+      "permalink": "https://www.threads.com/@1fatherx/post/Dhaj5n-kyeb"
     }
   }
 }
