@@ -2129,13 +2129,15 @@
       "permalink": "https://www.threads.com/@1fatherx/post/DhX_Gp-EtEh"
     },
     "SIX-199": {
-      "state": "publishing",
+      "state": "published",
       "children": [
         "18096065447505784",
         "18096065450505784"
       ],
-      "updated_at": "2026-12-26T02:25:56.343899+00:00",
-      "container_id": "18096065474505784"
+      "updated_at": "2026-12-26T02:26:02.591941+00:00",
+      "container_id": "18096065474505784",
+      "published_id": "18114532646574630",
+      "permalink": "https://www.threads.com/@1fatherx/post/DhZRn2Xiqgd"
     }
   }
 }
