@@ -2162,13 +2162,15 @@
       "permalink": "https://www.threads.com/@1fatherx/post/Dhaj5n-kyeb"
     },
     "SIX-202": {
-      "state": "publishing",
+      "state": "published",
       "children": [
         "18096183992505784",
         "18096183995505784"
       ],
-      "updated_at": "2026-12-27T02:34:55.453448+00:00",
-      "container_id": "18096184115505784"
+      "updated_at": "2026-12-27T02:35:01.469639+00:00",
+      "container_id": "18096184115505784",
+      "published_id": "17996849291858563",
+      "permalink": "https://www.threads.com/@1fatherx/post/Dhb3cdBiRTX"
     }
   }
 }
