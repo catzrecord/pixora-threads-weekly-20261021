@@ -2173,13 +2173,15 @@
       "permalink": "https://www.threads.com/@1fatherx/post/Dhb3cdBiRTX"
     },
     "SIX-203": {
-      "state": "publishing",
+      "state": "published",
       "children": [
         "18096202709505784",
         "18096202712505784"
       ],
-      "updated_at": "2026-12-27T06:12:53.994602+00:00",
-      "container_id": "18096202733505784"
+      "updated_at": "2026-12-27T06:12:59.403988+00:00",
+      "container_id": "18096202733505784",
+      "published_id": "18208950124380305",
+      "permalink": "https://www.threads.com/@1fatherx/post/DhcQY_HlXzK"
     }
   }
 }
